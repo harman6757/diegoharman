@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hidrate-se com Estilo</title>
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+    body {
+      background-color: #f0f9ff;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #00b4d8, #90e0ef);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+
+    header a {
+      text-decoration: none;
+      background-color: #0077b6;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    header a:hover {
+      background-color: #023e8a;
+    }
+
+    .section {
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .product-card {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .product-card:hover {
+      transform: scale(1.03);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: contain;
+      margin-bottom: 15px;
+    }
+
+    .product-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .product-card p {
+      font-weight: bold;
+      color: #0077b6;
+    }
+
+    .product-card button {
+      margin-top: 10px;
+      padding: 10px 20px;
+      background-color: #00b4d8;
+      border: none;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .benefits {
+      background-color: #e0f7fa;
+      border-radius: 10px;
+      padding: 40px;
+      margin-top: 40px;
+    }
+
+    .benefits ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .benefits li {
+      margin-bottom: 15px;
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .benefits li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #0077b6;
+      font-weight: bold;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    form input, form textarea {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    form button {
+      padding: 12px;
+      background-color: #0077b6;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    footer {
+      background-color: #023e8a;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    footer a {
+      color: #90e0ef;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header>
+    <h1>Hidrate-se com Estilo</h1>
+    <p>Garrafas reutilizáveis que cuidam de você e do planeta</p>
+    <a href="#produtos">Ver produtos</a>
+  </header>
+
+  <!-- Seção de Produtos -->
+  <section id="produtos" class="section">
+    <h2>Garrafas em Destaque</h2>
+    <div class="products">
+      <!-- Produto 1 -->
+      <div class="product-card">
+        <img src="https://via.placeholder.com/250x200?text=Garrafa+Azul" alt="Garrafa Azul">
+        <h3>Garrafa Azul</h3>
+        <p>R$ 39,90</p>
+        <button>Comprar agora</button>
+      </div>
+
+      <!-- Produto 2 -->
+      <div class="product-card">
+        <img src="https://via.placeholder.com/250x200?text=Garrafa+Verde" alt="Garrafa Verde">
+        <h3>Garrafa Verde</h3>
+        <p>R$ 42,90</p>
+        <button>Comprar agora</button>
+      </div>
+
+      <!-- Produto 3 -->
+      <div class="product-card">
+        <img src="https://via.placeholder.com/250x200?text=Garrafa+Transparente" alt="Garrafa Transparente">
+        <h3>Garrafa Transparente</h3>
+        <p>R$ 35,00</p>
+        <button>Comprar agora</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefícios -->
+  <section class="section benefits">
+    <h2>Por que escolher nossas garrafas?</h2>
+    <ul>
+      <li>Feitas com materiais sustentáveis</li>
+      <li>Design moderno e ergonômico</li>
+      <li>Economize e ajude o meio ambiente</li>
+      <li>Resistentes e duráveis</li>
+    </ul>
+  </section>
+
+  <!-- Contato -->
+  <section class="section">
+    <h2>Fale conosco</h2>
+    <form>
+      <input type="text" placeholder="Seu nome" required />
+      <input type="email" placeholder="Seu e-mail" required />
+      <textarea rows="5" placeholder="Sua mensagem" required></textarea>
+      <button type="submit">Enviar mensagem</button>
+    </form>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>© 2025 Hidrate-se com Estilo | Todos os direitos reservados</p>
+    <p>
+      <a href="#">Instagram</a> |
+      <a href="#">Facebook</a> |
+      <a href="mailto:contato@hidratese.com">contato@hidratese.com</a>
+    </p>
+  </footer>
+
+</body>
+</html>
